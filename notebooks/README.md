@@ -11,3 +11,5 @@
 - Upload "train_all.jsonl", "movies_clean.csv", and "spotify_clean.csv" when prompted.
 
 #### The .jsonl and .csv files were created by following instructions associated with the /preprocessing/ directory. (The files themselves are too large to upload to GitHub).
+
+#### Run 'sft_training' before 'grpo_training.'
